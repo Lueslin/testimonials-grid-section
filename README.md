@@ -26,7 +26,7 @@ Users should be able to:
 
 ### Screenshot
 
-![Testimonials grid section screenshot](./screenshot.png)
+(./screenshot.png)
 
 ### Links
 
